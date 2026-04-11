@@ -1,0 +1,2 @@
+FROM mginx
+COPY . /usr/share/nginx/html
